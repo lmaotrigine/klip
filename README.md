@@ -347,7 +347,7 @@ alias klpull='klip pull'
 - The [klip extension for VSCode](https://github.com/lmaotrigine/vscode-klip)
   is a first-party extension that allows copying and pasting text between hosts
   running the Visual Studio Code text editor.
-- [`klip.vim`](https://github.com/lmaotrigine/klip.vim) is a plugin for Vim/
+- [`klip.vim`](https://git.sr.ht/~lmaotrigine/klip.vim) is a plugin for Vim/
   Neovim that allows copying and pasting text.
 
 ## Use cases
